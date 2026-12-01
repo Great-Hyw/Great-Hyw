@@ -28,7 +28,8 @@ jobs:
 
       - name: Fetch weather and update README
         # 换城市：把 --city/--lat/--lon 改成你的城市（经纬度见 open-meteo.com 的 Geocoding）
-        run: python scripts/weather.py --city 南昌 --lat 28.682 --lon 115.858
+        run: python scriptsweather.py --city 抚州 --lat 27.96 --lon 116.35
+
 
       - name: Commit README changes
         run: |
