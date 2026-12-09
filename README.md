@@ -1,9 +1,8 @@
 <!--
   Great-Hyw · GitHub Profile README
-  Theme: Tokyo Night — #1a1b27 / #7aa2f7 / #bb9af7 / #7dcfff
+  Style: playful / cute — bright gradients, big emoji, fun copy
 
-  维护提示
-  · 全站统一 tokyonight 配色，想换主题时全局替换即可
+  维护提示 · Maintainer notes
   · 天气区块：.github/workflows/weather.yml + scripts/weather.py（Open-Meteo，免费无 Key），
     每天北京时间 07:00 / 19:00 自动刷新；换城市改 workflow 里的 --city / --lat / --lon，
     README 里的 START/END 标记不要删
@@ -12,39 +11,40 @@
   · 「可悬停的蛇」是独立静态页 snake/，需开 GitHub Pages 才能访问：
     Settings → Pages → Deploy from a branch → main / (root)；
     页面数据由同一个 Action 写进 snake/data.json
+  · 换精选项目：改下面 pin 卡片里的 repo 参数即可
   · 数据卡片用官方公共实例；不要加 include_all_commits / count_private（无 token 会报错）
-  · 若卡片偶发加载失败，刷新即可；也可自建 Vercel 实例替换域名
 -->
 
 <!-- ── 顶部横幅 ─────────────────────────────────────────────── -->
 <div align="center">
   <a href="https://github.com/Great-Hyw">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:bb9af7,100:7dcfff&height=230&section=header&text=Great-Hyw&fontSize=76&fontColor=ffffff&fontAlignY=40&desc=Huang%20Youwei%20%C2%B7%20Front-end%20and%20Full-stack%20Developer&descAlignY=61&descSize=18&animation=fadeIn" alt="Great-Hyw" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f093fb,50:f5576c,100:4facfe&height=230&section=header&text=Great-Hyw&fontSize=76&fontColor=ffffff&fontAlignY=40&desc=Huang%20Youwei%20%C2%B7%20Front-end%20and%20Full-stack%20Developer&descAlignY=61&descSize=18&animation=fadeIn" alt="Great-Hyw" />
   </a>
 </div>
 
 <!-- ── 动态打字 ─────────────────────────────────────────────── -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&center=true&vCenter=true&width=620&height=42&lines=Hi%2C+I%27m+Huang+Youwei;Vue+3+%C2%B7+Spring+Boot+%C2%B7+Git;I+build+things+that+feel+alive;Keep+learning%2C+keep+shipping" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&center=true&vCenter=true&width=680&height=42&lines=Hi%2C+I%27m+Huang+Youwei!;I+build+things+that+feel+alive;Spring+Boot+%C2%B7+Vue+3+%C2%B7+One+commit+at+a+time;Keep+learning%2C+keep+shipping" alt="typing" />
 </div>
 
 <!-- ── 状态徽章 ─────────────────────────────────────────────── -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Great-Hyw&label=VISITORS&color=7aa2f7&style=flat-square" alt="visitors" />
-  <img src="https://img.shields.io/github/followers/Great-Hyw?label=FOLLOWERS&style=flat-square&color=bb9af7&labelColor=1a1b27&logo=github&logoColor=c0caf5" alt="followers" />
-  <img src="https://img.shields.io/badge/FOCUS-FULL--STACK-9ece6a?style=flat-square&labelColor=1a1b27" alt="focus" />
-  <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-7dcfff?style=flat-square&labelColor=1a1b27" alt="open to collaboration" />
+  <img src="https://komarev.com/ghpvc/?username=Great-Hyw&label=VISITORS&color=f5576c&style=for-the-badge" alt="visitors" />
+  <img src="https://img.shields.io/github/followers/Great-Hyw?label=FOLLOWERS&style=for-the-badge&color=4facfe&labelColor=2d1b3d&logo=github&logoColor=white" alt="followers" />
+  <img src="https://img.shields.io/badge/FOCUS-FULL--STACK%20FUN-ffb86c?style=for-the-badge&labelColor=2d1b3d" alt="focus" />
+  <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-9bf6ff?style=for-the-badge&labelColor=2d1b3d" alt="open to collaboration" />
 </div>
 
 ---
 
 ## 🧭 关于我 · About
 
-> 用代码记录生活，用作品讲述故事。
+> 用代码记录生活，用作品讲述故事 · I record life with code and tell stories with what I build. 🎈
 
-- 🔭 **此刻在做**：[Lover_Days](https://github.com/Great-Hyw/Lover_Days) —— 记录每一个值得纪念的日子 ❤️
-- 🧩 **技术坐标**：Vue 3 前端 × Spring Boot 后端 × Cloudflare 部署
-- 💬 **欢迎交流**：Vue / Java / 
+- ❤️ **此刻在做 · Currently building**：[Lover_Days](https://github.com/Great-Hyw/Lover_Days) —— 记录每一个值得纪念的日子 · a tiny app for every day worth remembering
+- 🌱 **正在啃 · Learning out loud**：[Learanspring](https://github.com/Great-Hyw/Leranspring) —— Spring Boot 学习路线图：演示 → 练习 → 验收 → 复习，边学边部署 · a Spring Boot learning roadmap with runnable demos and tests
+- 🧩 **技术坐标 · Stack**：Vue 3 前端 × Spring Boot 后端 × Cloudflare 部署
+- 💬 **欢迎交流 · Say hi**：Vue / Java / Spring，聊聊构建过程最好玩
 
 ---
 
@@ -54,26 +54,26 @@
 
 **前端 · Frontend**
 
-<img src="https://img.shields.io/badge/Vue.js-1a1b27?style=flat-square&logo=vuedotjs&logoColor=41B883" alt="Vue.js" />
-<img src="https://img.shields.io/badge/Vite-1a1b27?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
-<img src="https://img.shields.io/badge/Pinia-1a1b27?style=flat-square&logo=pinia&logoColor=FFD859" alt="Pinia" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-1a1b27?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/JavaScript-1a1b27?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Vue.js-f5576c?style=flat-square&logo=vuedotjs&logoColor=41B883" alt="Vue.js" />
+<img src="https://img.shields.io/badge/Vite-ff8fab?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
+<img src="https://img.shields.io/badge/Pinia-ffb86c?style=flat-square&logo=pinia&logoColor=FFD859" alt="Pinia" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-9bf6ff?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/JavaScript-ffe066?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
 
 **后端 · Backend**
 
-<img src="https://img.shields.io/badge/Java-1a1b27?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
-<img src="https://img.shields.io/badge/Spring_Boot-1a1b27?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/MyBatis-1a1b27?style=flat-square" alt="MyBatis" />
-<img src="https://img.shields.io/badge/MySQL-1a1b27?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
-<img src="https://img.shields.io/badge/JWT-1a1b27?style=flat-square&logo=jsonwebtokens&logoColor=FB015B" alt="JWT" />
+<img src="https://img.shields.io/badge/Java-b5ff9f?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
+<img src="https://img.shields.io/badge/Spring_Boot-a0e8af?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/MyBatis-caffbf?style=flat-square" alt="MyBatis" />
+<img src="https://img.shields.io/badge/MySQL-9bf6ff?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
+<img src="https://img.shields.io/badge/JWT-ffadad?style=flat-square&logo=jsonwebtokens&logoColor=FB015B" alt="JWT" />
 
 **工程化 · Tooling**
 
-<img src="https://img.shields.io/badge/Cloudflare-1a1b27?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
-<img src="https://img.shields.io/badge/GitHub_Actions-1a1b27?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Git-1a1b27?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-<img src="https://img.shields.io/badge/Maven-1a1b27?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" />
+<img src="https://img.shields.io/badge/Cloudflare-ffd6a5?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/GitHub_Actions-bdb2ff?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Git-fd7bbf?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+<img src="https://img.shields.io/badge/Maven-ffff9c?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" />
 
 </div>
 
@@ -82,31 +82,28 @@
 ## 📊 数据面板 · GitHub Stats
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Great-Hyw&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Great-Hyw&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=12" alt="Top Languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Great-Hyw&show_icons=true&theme=radical&hide_border=true&border_radius=12&rank_icon=github" alt="GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Great-Hyw&layout=compact&langs_count=8&theme=radical&hide_border=true&border_radius=12" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Great-Hyw&theme=tokyonight&hide_border=true&border_radius=12&short_numbers=true" alt="GitHub Streak" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=Great-Hyw&theme=radical&hide_border=true&border_radius=12&short_numbers=true" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Great-Hyw&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution Activity" />
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Great-Hyw&theme=radical&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution Activity" />
 </div>
 
 ---
 
-## 🚀 精选项目 · Featured Projects
+## 🎡 精选项目 · Featured Projects
 
 <div align="center">
   <a href="https://github.com/Great-Hyw/Lover_Days">
-    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Great-Hyw&repo=Lover_Days&theme=tokyonight&hide_border=true&border_radius=12" alt="Lover_Days" />
+    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Great-Hyw&repo=Lover_Days&theme=radical&hide_border=true&border_radius=12" alt="Lover_Days" />
   </a>
-  <a href="https://github.com/Great-Hyw/AI-Habit-Tracking-Dashboard">
-    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Great-Hyw&repo=AI-Habit-Tracking-Dashboard&theme=tokyonight&hide_border=true&border_radius=12" alt="AI-Habit-Tracking-Dashboard" />
-  </a>
-  <a href="https://github.com/Great-Hyw/Telers">
-    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Great-Hyw&repo=Telers&theme=tokyonight&hide_border=true&border_radius=12" alt="Telers" />
+  <a href="https://github.com/Great-Hyw/Leranspring">
+    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Great-Hyw&repo=Leranspring&theme=radical&hide_border=true&border_radius=12" alt="Leranspring" />
   </a>
 </div>
 
@@ -137,7 +134,7 @@
 
 ## 🐍 贡献吞噬者 · Contribution Snake
 
-<sub>看我咬不咬你就完了 · 每一格 = 一天，颜色越深 = 当天提交越多</sub>
+<sub>看我咬不咬你就完了 · Watch it chomp through my commit calendar · 每一格 = 一天，颜色越深 = 当天提交越多</sub>
 
 <!--
   说明：snk 生成的蛇只是一段「贡献日历动画」，格子颜色 = 当天提交量（0 / 1-2 / 3-5 / 6-9 / 10+ 五档）。
@@ -203,16 +200,16 @@
 
 <div align="center">
   <a href="https://github.com/Great-Hyw">
-    <img src="https://img.shields.io/badge/GitHub-@Great--Hyw-1a1b27?style=for-the-badge&logo=github&logoColor=c0caf5" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-@Great--Hyw-ff8fab?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <br />
-  <sub>欢迎在 Issues 里找我聊天 · 也欢迎给我的项目点一颗 ⭐</sub>
+  <sub>欢迎在 Issues 里找我聊天 · 也欢迎给我的项目点一颗 ⭐ 一起把它们养大</sub>
 </div>
 
 <div align="center">
-  <sub>“把每一个值得纪念的日子，都写成代码。”</sub>
+  <sub>“把每一个值得纪念的日子，都写成代码。” · “Turn every day worth remembering into code.”</sub>
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7dcfff,50:bb9af7,100:7aa2f7&height=120&section=footer" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,50:f5576c,100:f093fb&height=120&section=footer" alt="footer" />
 </div>
