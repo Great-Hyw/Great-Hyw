@@ -11,14 +11,17 @@
   · 「可悬停的蛇」是独立静态页 snake/，需开 GitHub Pages 才能访问：
     Settings → Pages → Deploy from a branch → main / (root)；
     页面数据由同一个 Action 写进 snake/data.json
-  · 换精选项目：改下面 pin 卡片里的 repo 参数即可
-  · 数据卡片用官方公共实例；不要加 include_all_commits / count_private（无 token 会报错）
+  · 换精选项目：改下面 pin 卡片（assets/pin-*.svg）或直接换成 shields.io 徽章即可
+  · ⚠️ 2026-12-09：github-readme-stats / capsule-render / activity-graph 这类 vercel.app
+    服务在国内网络无法访问（链接存在但图片载不出来），所以横幅、数据卡片、pin 卡片
+    已换成仓库 assets/ 里的本地 SVG（数字手工维护，改动后直接提交即可）；
+    要改卡片内容就编辑对应 SVG 文本。网络通畅时想用回动态卡片，可参考注释里的原地址。
 -->
 
-<!-- ── 顶部横幅 ─────────────────────────────────────────────── -->
+<!-- ── 顶部横幅（本地 SVG：capsule-render 的 vercel.app 实例国内加载失败） ── -->
 <div align="center">
   <a href="https://github.com/Great-Hyw">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f093fb,50:f5576c,100:4facfe&height=230&section=header&text=Great-Hyw&fontSize=76&fontColor=ffffff&fontAlignY=40&desc=Huang%20Youwei%20%C2%B7%20Front-end%20and%20Full-stack%20Developer&descAlignY=61&descSize=18&animation=fadeIn" alt="Great-Hyw" />
+    <img src="./assets/banner-header.svg" alt="Great-Hyw — Huang Youwei · Front-end and Full-stack Developer" width="850" />
   </a>
 </div>
 
@@ -81,18 +84,23 @@
 
 ## 📊 数据面板 · GitHub Stats
 
+<!-- github-readme-stats 的 vercel.app 实例国内载不出来；
+     streak-stats.demolab.com 实测可用，保留动态卡片。
+     想用回动态 Stats / Top-Langs（需代理）可换回：
+https://github-readme-stats.vercel.app/api?username=Great-Hyw&show_icons=true&theme=radical
+https://github-readme-stats.vercel.app/api/top-langs/?username=Great-Hyw&layout=compact&theme=radical -->
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Great-Hyw&show_icons=true&theme=radical&hide_border=true&border_radius=12&rank_icon=github" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Great-Hyw&layout=compact&langs_count=8&theme=radical&hide_border=true&border_radius=12" alt="Top Languages" />
+  <img height="140" src="./assets/stats-card.svg" alt="GitHub Stats — 本地卡片，数字手工维护" />
+  <img height="140" src="./assets/langs-card.svg" alt="Most Used Languages — 本地卡片，数字手工维护" />
 </div>
 
 <div align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=Great-Hyw&theme=radical&hide_border=true&border_radius=12&short_numbers=true" alt="GitHub Streak" />
 </div>
 
-<div align="center">
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Great-Hyw&theme=radical&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution Activity" />
-</div>
+<!-- 活动折线图（github-readme-activity-graph，vercel.app）国内无法加载，注释保留：
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Great-Hyw&theme=radical&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution Activity" />
+ Activity 的替代视图见下面的提交日历与贡献蛇。 -->
 
 ---
 
@@ -100,11 +108,15 @@
 
 <div align="center">
   <a href="https://github.com/Great-Hyw/Lover_Days">
-    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Great-Hyw&repo=Lover_Days&theme=radical&hide_border=true&border_radius=12" alt="Lover_Days" />
+    <img width="45%" src="./assets/pin-lover-days.svg" alt="Lover_Days — 记录每一个值得纪念的日子" />
   </a>
   <a href="https://github.com/Great-Hyw/Leranspring">
-    <img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Great-Hyw&repo=Leranspring&theme=radical&hide_border=true&border_radius=12" alt="Leranspring" />
+    <img width="45%" src="./assets/pin-leranspring.svg" alt="Leranspring — Spring Boot 学习路线图" />
   </a>
+  <!-- pin 卡片（github-readme-stats /api/pin/，vercel.app）国内加载失败，注释保留：
+<img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Great-Hyw&repo=Lover_Days&theme=radical" alt="Lover_Days" />
+<img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Great-Hyw&repo=Leranspring&theme=radical" alt="Leranspring" />
+  -->
 </div>
 
 <div align="center">
@@ -183,14 +195,14 @@
 <tr><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"><sub>10月</sub></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"><sub>11月</sub></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"><sub>12月</sub></td></tr>
 <tr><td align="center"><sub>一</sub></td><td align="center" title="2026-09-14（周一）· 0 次提交">·</td><td align="center" title="2026-09-21（周一）· 0 次提交">·</td><td align="center" title="2026-09-28（周一）· 0 次提交">·</td><td align="center" title="2026-10-05（周一）· 0 次提交">·</td><td align="center" title="2026-10-12（周一）· 2 次提交">░</td><td align="center" title="2026-10-19（周一）· 0 次提交">·</td><td align="center" title="2026-10-26（周一）· 0 次提交">·</td><td align="center" title="2026-11-02（周一）· 0 次提交">·</td><td align="center" title="2026-11-09（周一）· 0 次提交">·</td><td align="center" title="2026-11-16（周一）· 1 次提交">░</td><td align="center" title="2026-11-23（周一）· 10 次提交">█</td><td align="center" title="2026-11-30（周一）· 1 次提交">░</td><td align="center" title="2026-12-07（周一）· 3 次提交">▒</td></tr>
 <tr><td align="center"><sub>二</sub></td><td align="center" title="2026-09-15（周二）· 0 次提交">·</td><td align="center" title="2026-09-22（周二）· 0 次提交">·</td><td align="center" title="2026-09-29（周二）· 0 次提交">·</td><td align="center" title="2026-10-06（周二）· 0 次提交">·</td><td align="center" title="2026-10-13（周二）· 0 次提交">·</td><td align="center" title="2026-10-20（周二）· 0 次提交">·</td><td align="center" title="2026-10-27（周二）· 0 次提交">·</td><td align="center" title="2026-11-03（周二）· 0 次提交">·</td><td align="center" title="2026-11-10（周二）· 0 次提交">·</td><td align="center" title="2026-11-17（周二）· 0 次提交">·</td><td align="center" title="2026-11-24（周二）· 4 次提交">▒</td><td align="center" title="2026-12-01（周二）· 3 次提交">▒</td><td align="center" title="2026-12-08（周二）· 0 次提交">·</td></tr>
-<tr><td align="center"><sub>三</sub></td><td align="center" title="2026-09-16（周三）· 0 次提交">·</td><td align="center" title="2026-09-23（周三）· 0 次提交">·</td><td align="center" title="2026-09-30（周三）· 0 次提交">·</td><td align="center" title="2026-10-07（周三）· 0 次提交">·</td><td align="center" title="2026-10-14（周三）· 0 次提交">·</td><td align="center" title="2026-10-21（周三）· 0 次提交">·</td><td align="center" title="2026-10-28（周三）· 0 次提交">·</td><td align="center" title="2026-11-04（周三）· 0 次提交">·</td><td align="center" title="2026-11-11（周三）· 0 次提交">·</td><td align="center" title="2026-11-18（周三）· 1 次提交">░</td><td align="center" title="2026-11-25（周三）· 1 次提交">░</td><td align="center" title="2026-12-02（周三）· 0 次提交">·</td><td align="center" title="2026-12-09（周三）· 1 次提交">░</td></tr>
+<tr><td align="center"><sub>三</sub></td><td align="center" title="2026-09-16（周三）· 0 次提交">·</td><td align="center" title="2026-09-23（周三）· 0 次提交">·</td><td align="center" title="2026-09-30（周三）· 0 次提交">·</td><td align="center" title="2026-10-07（周三）· 0 次提交">·</td><td align="center" title="2026-10-14（周三）· 0 次提交">·</td><td align="center" title="2026-10-21（周三）· 0 次提交">·</td><td align="center" title="2026-10-28（周三）· 0 次提交">·</td><td align="center" title="2026-11-04（周三）· 0 次提交">·</td><td align="center" title="2026-11-11（周三）· 0 次提交">·</td><td align="center" title="2026-11-18（周三）· 1 次提交">░</td><td align="center" title="2026-11-25（周三）· 1 次提交">░</td><td align="center" title="2026-12-02（周三）· 0 次提交">·</td><td align="center"></td></tr>
 <tr><td align="center"><sub>四</sub></td><td align="center" title="2026-09-17（周四）· 0 次提交">·</td><td align="center" title="2026-09-24（周四）· 0 次提交">·</td><td align="center" title="2026-10-01（周四）· 0 次提交">·</td><td align="center" title="2026-10-08（周四）· 0 次提交">·</td><td align="center" title="2026-10-15（周四）· 0 次提交">·</td><td align="center" title="2026-10-22（周四）· 0 次提交">·</td><td align="center" title="2026-10-29（周四）· 0 次提交">·</td><td align="center" title="2026-11-05（周四）· 0 次提交">·</td><td align="center" title="2026-11-12（周四）· 0 次提交">·</td><td align="center" title="2026-11-19（周四）· 1 次提交">░</td><td align="center" title="2026-11-26（周四）· 1 次提交">░</td><td align="center" title="2026-12-03（周四）· 0 次提交">·</td><td align="center"></td></tr>
 <tr><td align="center"><sub>五</sub></td><td align="center" title="2026-09-18（周五）· 0 次提交">·</td><td align="center" title="2026-09-25（周五）· 0 次提交">·</td><td align="center" title="2026-10-02（周五）· 0 次提交">·</td><td align="center" title="2026-10-09（周五）· 0 次提交">·</td><td align="center" title="2026-10-16（周五）· 0 次提交">·</td><td align="center" title="2026-10-23（周五）· 0 次提交">·</td><td align="center" title="2026-10-30（周五）· 0 次提交">·</td><td align="center" title="2026-11-06（周五）· 0 次提交">·</td><td align="center" title="2026-11-13（周五）· 0 次提交">·</td><td align="center" title="2026-11-20（周五）· 0 次提交">·</td><td align="center" title="2026-11-27（周五）· 1 次提交">░</td><td align="center" title="2026-12-04（周五）· 0 次提交">·</td><td align="center"></td></tr>
 <tr><td align="center"><sub>六</sub></td><td align="center" title="2026-09-19（周六）· 0 次提交">·</td><td align="center" title="2026-09-26（周六）· 0 次提交">·</td><td align="center" title="2026-10-03（周六）· 0 次提交">·</td><td align="center" title="2026-10-10（周六）· 0 次提交">·</td><td align="center" title="2026-10-17（周六）· 0 次提交">·</td><td align="center" title="2026-10-24（周六）· 0 次提交">·</td><td align="center" title="2026-10-31（周六）· 0 次提交">·</td><td align="center" title="2026-11-07（周六）· 0 次提交">·</td><td align="center" title="2026-11-14（周六）· 0 次提交">·</td><td align="center" title="2026-11-21（周六）· 1 次提交">░</td><td align="center" title="2026-11-28（周六）· 0 次提交">·</td><td align="center" title="2026-12-05（周六）· 0 次提交">·</td><td align="center"></td></tr>
 <tr><td align="center"><sub>日</sub></td><td align="center" title="2026-09-20（周日）· 0 次提交">·</td><td align="center" title="2026-09-27（周日）· 0 次提交">·</td><td align="center" title="2026-10-04（周日）· 0 次提交">·</td><td align="center" title="2026-10-11（周日）· 0 次提交">·</td><td align="center" title="2026-10-18（周日）· 0 次提交">·</td><td align="center" title="2026-10-25（周日）· 0 次提交">·</td><td align="center" title="2026-11-01（周日）· 0 次提交">·</td><td align="center" title="2026-11-08（周日）· 0 次提交">·</td><td align="center" title="2026-11-15（周日）· 0 次提交">·</td><td align="center" title="2026-11-22（周日）· 6 次提交">▓</td><td align="center" title="2026-11-29（周日）· 0 次提交">·</td><td align="center" title="2026-12-06（周日）· 1 次提交">░</td><td align="center"></td></tr>
 </table>
 
-<sub>近 13 周（2026-09-14 → 2026-12-09）共 38 次提交　·　字符越密 = 当天提交越多：· ░ ▒ ▓ █　·　把鼠标停在格子上即可看当天日期与次数</sub>
+<sub>近 13 周（2026-09-14 → 2026-12-08）共 37 次提交　·　字符越密 = 当天提交越多：· ░ ▒ ▓ █　·　把鼠标停在格子上即可看当天日期与次数</sub>
 
 <!--END_SECTION:contribs-->
 
@@ -211,5 +223,5 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,50:f5576c,100:f093fb&height=120&section=footer" alt="footer" />
+  <img src="./assets/banner-footer.svg" alt="Thanks for visiting · 感谢来访" width="850" />
 </div>
