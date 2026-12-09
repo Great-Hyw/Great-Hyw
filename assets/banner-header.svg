@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="230" viewBox="0 0 850 230" role="img" aria-label="Great-Hyw — Huang Youwei · Front-end and Full-stack Developer">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f093fb"/>
+      <stop offset="0.5" stop-color="#f5576c"/>
+      <stop offset="1" stop-color="#4facfe"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,0 H850 V150 C760,196 660,124 560,158 C460,192 380,128 280,162 C180,196 90,132 0,162 Z" fill="url(#sky)"/>
+  <circle cx="86" cy="58" r="34" fill="#ffffff" opacity="0.12"/>
+  <circle cx="148" cy="150" r="13" fill="#ffffff" opacity="0.16"/>
+  <circle cx="766" cy="64" r="42" fill="#ffffff" opacity="0.10"/>
+  <circle cx="708" cy="150" r="9" fill="#ffffff" opacity="0.20"/>
+  <circle cx="640" cy="40" r="6" fill="#ffffff" opacity="0.25"/>
+  <circle cx="220" cy="88" r="5" fill="#ffffff" opacity="0.28"/>
+  <path d="M120 38 l3.4 8.6 8.6 3.4 -8.6 3.4 -3.4 8.6 -3.4 -8.6 -8.6 -3.4 8.6 -3.4 Z" fill="#ffffff" opacity="0.9"/>
+  <path d="M736 96 l2.6 6.4 6.4 2.6 -6.4 2.6 -2.6 6.4 -2.6 -6.4 -6.4 -2.6 6.4 -2.6 Z" fill="#ffffff" opacity="0.75"/>
+  <path transform="translate(84,120) scale(1.15)" fill="#ffffff" opacity="0.9" d="M12 21s-6.7-4.4-9.4-7.1C.9 12.2.9 9.4 2.6 7.6a4.7 4.7 0 0 1 6.7 0L12 10.3l2.7-2.7a4.7 4.7 0 0 1 6.7 6.7C18.7 16.6 12 21 12 21z"/>
+  <text x="425" y="104" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',Verdana,sans-serif" font-size="78" font-weight="800" fill="#ffffff" letter-spacing="2">Great-Hyw</text>
+  <text x="425" y="146" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',Verdana,sans-serif" font-size="19" fill="#ffffff" opacity="0.92">Huang Youwei · Front-end &amp; Full-stack Developer</text>
+</svg>

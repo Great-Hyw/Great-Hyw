@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="130" viewBox="0 0 400 130" role="img" aria-label="Most Used Languages">
+  <defs>
+    <linearGradient id="lsbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1025"/>
+      <stop offset="1" stop-color="#2d1b3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="130" rx="12" fill="url(#lsbg)"/>
+  <rect x="0.5" y="0.5" width="399" height="129" rx="12" fill="none" stroke="#fe428e" stroke-opacity="0.55"/>
+  <text x="26" y="38" font-family="'Segoe UI',Verdana,sans-serif" font-size="21" font-weight="800" fill="#ff8fab">Most Used Languages 🗂</text>
+  <text x="26" y="72" font-family="'Segoe UI',Verdana,sans-serif" font-size="15" fill="#e4e2e2">Java / Spring Boot</text>
+  <rect x="256" y="78" width="120" height="10" rx="5" fill="#3b2a4d"/>
+  <rect x="256" y="78" width="86" height="10" rx="5" fill="#6db33f"/>
+  <text x="256" y="72" font-family="'Segoe UI',Verdana,sans-serif" font-size="14" font-weight="700" fill="#a9fef7">71%</text>
+  <text x="26" y="104" font-family="'Segoe UI',Verdana,sans-serif" font-size="15" fill="#e4e2e2">JavaScript / Vue 3</text>
+  <rect x="256" y="110" width="120" height="10" rx="5" fill="#3b2a4d"/>
+  <rect x="256" y="110" width="34" height="10" rx="5" fill="#41b883"/>
+  <text x="256" y="104" font-family="'Segoe UI',Verdana,sans-serif" font-size="14" font-weight="700" fill="#a9fef7">28%</text>
+</svg>
