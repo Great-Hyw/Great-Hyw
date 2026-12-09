@@ -1,21 +1,40 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="230" viewBox="0 0 850 230" role="img" aria-label="Great-Hyw — Huang Youwei · Front-end and Full-stack Developer">
   <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f093fb"/>
-      <stop offset="0.5" stop-color="#f5576c"/>
-      <stop offset="1" stop-color="#4facfe"/>
+    <linearGradient id="nbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#101a33"/>
+    </linearGradient>
+    <linearGradient id="nwave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="ntitle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#eaf2ff"/>
+      <stop offset="1" stop-color="#a5b8e8"/>
     </linearGradient>
   </defs>
-  <path d="M0,0 H850 V150 C760,196 660,124 560,158 C460,192 380,128 280,162 C180,196 90,132 0,162 Z" fill="url(#sky)"/>
-  <circle cx="86" cy="58" r="34" fill="#ffffff" opacity="0.12"/>
-  <circle cx="148" cy="150" r="13" fill="#ffffff" opacity="0.16"/>
-  <circle cx="766" cy="64" r="42" fill="#ffffff" opacity="0.10"/>
-  <circle cx="708" cy="150" r="9" fill="#ffffff" opacity="0.20"/>
-  <circle cx="640" cy="40" r="6" fill="#ffffff" opacity="0.25"/>
-  <circle cx="220" cy="88" r="5" fill="#ffffff" opacity="0.28"/>
-  <path d="M120 38 l3.4 8.6 8.6 3.4 -8.6 3.4 -3.4 8.6 -3.4 -8.6 -8.6 -3.4 8.6 -3.4 Z" fill="#ffffff" opacity="0.9"/>
-  <path d="M736 96 l2.6 6.4 6.4 2.6 -6.4 2.6 -2.6 6.4 -2.6 -6.4 -6.4 -2.6 6.4 -2.6 Z" fill="#ffffff" opacity="0.75"/>
-  <path transform="translate(84,120) scale(1.15)" fill="#ffffff" opacity="0.9" d="M12 21s-6.7-4.4-9.4-7.1C.9 12.2.9 9.4 2.6 7.6a4.7 4.7 0 0 1 6.7 0L12 10.3l2.7-2.7a4.7 4.7 0 0 1 6.7 6.7C18.7 16.6 12 21 12 21z"/>
-  <text x="425" y="104" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',Verdana,sans-serif" font-size="78" font-weight="800" fill="#ffffff" letter-spacing="2">Great-Hyw</text>
-  <text x="425" y="146" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',Verdana,sans-serif" font-size="19" fill="#ffffff" opacity="0.92">Huang Youwei · Front-end &amp; Full-stack Developer</text>
+  <rect width="850" height="230" fill="url(#nbg)"/>
+  <g stroke="#26406b" stroke-opacity="0.16" stroke-width="1">
+    <path d="M0,46 H850 M0,92 H850 M0,138 H850"/>
+    <path d="M106,0 V230 M212,0 V230 M318,0 V230 M425,0 V230 M531,0 V230 M637,0 V230 M744,0 V230"/>
+  </g>
+  <g fill="#cfe4ff">
+    <circle cx="72" cy="54" r="2.4" opacity="0.8"/>
+    <circle cx="150" cy="30" r="1.6" opacity="0.5"/>
+    <circle cx="236" cy="66" r="1.8" opacity="0.55"/>
+    <circle cx="330" cy="26" r="1.4" opacity="0.45"/>
+    <circle cx="700" cy="36" r="2" opacity="0.6"/>
+    <circle cx="776" cy="70" r="1.6" opacity="0.5"/>
+    <circle cx="820" cy="26" r="1.4" opacity="0.4"/>
+  </g>
+  <g stroke="#7dd3fc" stroke-width="1.4" opacity="0.7">
+    <path d="M782,52 h12 M788,46 v12"/>
+    <path d="M104,84 h10 M109,79 v10"/>
+  </g>
+  <text x="52" y="66" font-family="'Consolas','Courier New',monospace" font-size="22" fill="#3d5a8f">&lt;/&gt;</text>
+  <text x="425" y="98" text-anchor="middle" font-family="'Segoe UI',Verdana,sans-serif" font-size="66" font-weight="800" fill="url(#ntitle)" letter-spacing="1">Great-Hyw</text>
+  <text x="425" y="126" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="16" fill="#7dd3fc" letter-spacing="3">HUANG YOUWEI · FRONT-END × FULL-STACK</text>
+  <path d="M0,172 C90,146 180,192 270,168 C360,144 450,190 540,166 C630,142 720,186 810,162 C825,158 840,160 850,158 V230 H0 Z" fill="url(#nwave)" opacity="0.18"/>
+  <path d="M0,182 C90,158 180,202 270,180 C360,158 450,200 540,178 C630,156 720,196 810,174 C825,170 840,172 850,170 V230 H0 Z" fill="url(#nwave)"/>
 </svg>

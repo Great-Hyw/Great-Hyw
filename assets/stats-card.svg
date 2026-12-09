@@ -1,18 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="130" viewBox="0 0 400 130" role="img" aria-label="Great-Hyw GitHub Stats">
   <defs>
-    <linearGradient id="gsbg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1a1025"/>
-      <stop offset="1" stop-color="#2d1b3d"/>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1424"/>
+      <stop offset="1" stop-color="#111a30"/>
+    </linearGradient>
+    <linearGradient id="sln" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
     </linearGradient>
   </defs>
-  <rect width="400" height="130" rx="12" fill="url(#gsbg)"/>
-  <rect x="0.5" y="0.5" width="399" height="129" rx="12" fill="none" stroke="#fe428e" stroke-opacity="0.55"/>
-  <text x="26" y="38" font-family="'Segoe UI',Verdana,sans-serif" font-size="21" font-weight="800" fill="#ff8fab">Great-Hyw's GitHub Stats ⚡</text>
-  <circle cx="36" cy="66" r="4" fill="#fe428e"/>
-  <text x="52" y="72" font-family="'Segoe UI',Verdana,sans-serif" font-size="15" fill="#e4e2e2">Total Stars</text>
-  <text x="300" y="72" font-family="'Segoe UI',Verdana,sans-serif" font-size="15" font-weight="700" fill="#a9fef7">7+</text>
-  <circle cx="36" cy="92" r="4" fill="#f8d847"/>
-  <text x="52" y="98" font-family="'Segoe UI',Verdana,sans-serif" font-size="15" fill="#e4e2e2">Total Commits (2026)</text>
-  <text x="300" y="98" font-family="'Segoe UI',Verdana,sans-serif" font-size="15" font-weight="700" fill="#a9fef7">96</text>
-  <circle cx="36" cy="118" r="0" fill="none"/>
+  <rect width="400" height="130" rx="12" fill="url(#sbg)"/>
+  <rect x="0.75" y="0.75" width="398.5" height="128.5" rx="11.5" fill="none" stroke="url(#sln)" stroke-opacity="0.7" stroke-width="1.5"/>
+  <text x="24" y="34" font-family="'Segoe UI',Verdana,sans-serif" font-size="18" font-weight="800" fill="#eaf2ff">Great-Hyw's GitHub Stats ⚡</text>
+  <circle cx="32" cy="58" r="4" fill="#22d3ee"/>
+  <text x="48" y="63" font-family="'Segoe UI',Verdana,sans-serif" font-size="14" fill="#a9b8d8">Total Stars</text>
+  <text x="376" y="63" text-anchor="end" font-family="'Consolas','Courier New',monospace" font-size="15" font-weight="700" fill="#7dd3fc">7+</text>
+  <circle cx="32" cy="88" r="4" fill="#f472b6"/>
+  <text x="48" y="93" font-family="'Segoe UI',Verdana,sans-serif" font-size="14" fill="#a9b8d8">Total Commits (2026)</text>
+  <text x="376" y="93" text-anchor="end" font-family="'Consolas','Courier New',monospace" font-size="15" font-weight="700" fill="#7dd3fc">96</text>
+  <circle cx="32" cy="112" r="4" fill="#8b5cf6"/>
+  <text x="48" y="117" font-family="'Segoe UI',Verdana,sans-serif" font-size="14" fill="#a9b8d8">Code Focus</text>
+  <text x="376" y="117" text-anchor="end" font-family="'Consolas','Courier New',monospace" font-size="15" font-weight="700" fill="#7dd3fc">Vue × Spring</text>
 </svg>

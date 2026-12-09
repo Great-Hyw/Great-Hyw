@@ -1,14 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="140" viewBox="0 0 850 140" role="img" aria-label="Thanks for visiting · 感谢来访">
   <defs>
-    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#4facfe"/>
-      <stop offset="0.5" stop-color="#f5576c"/>
-      <stop offset="1" stop-color="#f093fb"/>
+    <linearGradient id="fbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101a33"/>
+      <stop offset="1" stop-color="#0b1020"/>
+    </linearGradient>
+    <linearGradient id="fwave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f472b6"/>
+      <stop offset="0.45" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
     </linearGradient>
   </defs>
-  <path d="M0,64 C90,32 180,92 280,62 C380,32 460,88 560,58 C660,28 760,84 850,54 V140 H0 Z" fill="url(#sea)"/>
-  <circle cx="130" cy="104" r="20" fill="#ffffff" opacity="0.12"/>
-  <circle cx="700" cy="100" r="26" fill="#ffffff" opacity="0.12"/>
-  <circle cx="620" cy="86" r="8" fill="#ffffff" opacity="0.2"/>
-  <text x="425" y="112" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',Verdana,sans-serif" font-size="17" font-weight="600" fill="#ffffff" opacity="0.95">Thanks for visiting · 感谢来访</text>
+  <rect width="850" height="140" fill="url(#fbg)"/>
+  <path d="M0,30 C90,10 190,42 290,26 C390,10 490,42 590,26 C690,10 780,36 850,24 V0 H0 Z" fill="url(#fwave)" opacity="0.35"/>
+  <path d="M0,42 C90,20 190,54 290,36 C390,18 490,52 590,34 C690,16 780,48 850,32 V0 H0 Z" fill="url(#fwave)"/>
+  <g fill="#cfe4ff">
+    <circle cx="120" cy="96" r="1.8" opacity="0.5"/>
+    <circle cx="212" cy="72" r="1.4" opacity="0.4"/>
+    <circle cx="664" cy="90" r="2" opacity="0.55"/>
+    <circle cx="748" cy="70" r="1.4" opacity="0.4"/>
+  </g>
+  <text x="425" y="104" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',Verdana,sans-serif" font-size="19" font-weight="600" fill="#dbe6ff">Thanks for visiting · 感谢来访</text>
+  <text x="425" y="124" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="12" fill="#5b76a8">git commit -m "see you next time"</text>
 </svg>
