@@ -137,8 +137,8 @@ https://github-readme-stats.vercel.app/api/top-langs/?username=Great-Hyw&layout=
 <!--START_SECTION:weather-->
 
 <div align="center">
-  <b>🌧️ 抚州 · 毛毛雨 4.4℃</b><br />
-  <sub>体感 1℃　·　湿度 93%　·　风 2 级（10 km/h）　·　今日 4~5℃　·　降水概率 100%　·　更新于 2026-12-16 18:00</sub>
+  <b>☁️ 抚州 · 阴 3.5℃</b><br />
+  <sub>体感 0℃　·　湿度 92%　·　风 2 级（11 km/h）　·　今日 3~9℃　·　降水概率 82%　·　更新于 2026-12-17 04:00</sub>
 </div>
 
 <!--END_SECTION:weather-->
