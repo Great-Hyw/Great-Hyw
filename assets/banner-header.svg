@@ -1,35 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="230" viewBox="0 0 850 230" role="img" aria-label="Great-Hyw — Huang Youwei · Front-end and Full-stack Developer">
   <defs>
-    <linearGradient id="nbg" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="1" stop-color="#13203c"/>
+      <stop offset="1" stop-color="#1e3e66"/>
     </linearGradient>
-    <linearGradient id="ntitle" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#eef4ff"/>
-      <stop offset="1" stop-color="#b9ccec"/>
+    <linearGradient id="tt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b8cff2"/>
     </linearGradient>
   </defs>
-  <rect width="850" height="230" fill="url(#nbg)"/>
-  <g stroke="#2a3d5c" stroke-opacity="0.7" stroke-width="1">
-    <path d="M0,46 H850 M0,92 H850 M0,138 H850"/>
-    <path d="M106,0 V230 M212,0 V230 M318,0 V230 M425,0 V230 M531,0 V230 M637,0 V230 M744,0 V230"/>
-  </g>
-  <g fill="#b8cce8">
-    <circle cx="72" cy="54" r="2.4" opacity="0.8"/>
-    <circle cx="150" cy="30" r="1.6" opacity="0.5"/>
-    <circle cx="236" cy="66" r="1.8" opacity="0.55"/>
-    <circle cx="330" cy="26" r="1.4" opacity="0.45"/>
-    <circle cx="700" cy="36" r="2" opacity="0.6"/>
-    <circle cx="776" cy="70" r="1.6" opacity="0.5"/>
-    <circle cx="820" cy="26" r="1.4" opacity="0.4"/>
-  </g>
-  <g stroke="#7ba3d6" stroke-width="1.4" opacity="0.8">
-    <path d="M782,52 h12 M788,46 v12"/>
-    <path d="M104,84 h10 M109,79 v10"/>
-  </g>
-  <text x="52" y="66" font-family="'Consolas','Courier New',monospace" font-size="22" fill="#46608f">&lt;/&gt;</text>
-  <text x="425" y="98" text-anchor="middle" font-family="'Segoe UI',Verdana,sans-serif" font-size="66" font-weight="800" fill="url(#ntitle)" letter-spacing="1">Great-Hyw</text>
-  <text x="425" y="126" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="16" fill="#93b3de" letter-spacing="3">HUANG YOUWEI · FRONT-END × FULL-STACK</text>
-  <path d="M0,172 C90,146 180,192 270,168 C360,144 450,190 540,166 C630,142 720,186 810,162 C825,158 840,160 850,158 V230 H0 Z" fill="#5a7fae" opacity="0.15"/>
-  <path d="M0,182 C90,158 180,202 270,180 C360,158 450,200 540,178 C630,156 720,196 810,174 C825,170 840,172 850,170 V230 H0 Z" fill="#5a7fae"/>
+  <rect width="850" height="230" fill="url(#bg)"/>
+  <text x="425" y="118" text-anchor="middle" font-family="'Segoe UI',Verdana,sans-serif" font-size="74" font-weight="800" fill="url(#tt)" letter-spacing="1">Great-Hyw</text>
+  <text x="425" y="152" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="16" fill="#9cb8e0" letter-spacing="3">HUANG YOUWEI · FRONT-END × FULL-STACK</text>
 </svg>
