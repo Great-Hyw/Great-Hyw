@@ -1,24 +1,34 @@
 <!--
-  Great-Hyw · 个人主页
+  Great-Hyw · Profile README
+  · 顶部横幅 / 底部横幅用的是仓库 assets/ 里的本地 SVG，数字与文字请改对应 SVG
   · weather / contribs 两段由 Actions 自动写入，START/END 标记不要删除、不要改名
   · 换城市：改 .github/workflows/weather.yml 里的 --city / --lat / --lon
 -->
 
 <div align="center">
+  <a href="https://github.com/Great-Hyw">
+    <img src="./assets/banner-header.svg" alt="Great-Hyw — Huang Youwei" width="850" />
+  </a>
+</div>
 
-<sub>HELLO，我是黄有为 · Great-Hyw</sub>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&color=9fb3d9&pause=1200&center=true&vCenter=true&width=680&height=40&lines=Hi%2C+I%27m+Huang+Youwei!;Building+little+things+that+feel+alive;Vue+3+%C2%B7+Spring+Boot+%C2%B7+one+commit+at+a+time;Keep+learning%2C+keep+shipping" alt="typing" />
+</div>
 
-### 写点小东西，把还想记得的日子留下来。
-
-<sub>前端多一点，后端也在学 · 喜欢把脑子里的想法做成能点开的东西</sub>
-
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=Great-Hyw&label=VISITORS&color=22d3ee&style=for-the-badge" alt="visitors" />
+  <img src="https://img.shields.io/github/followers/Great-Hyw?label=FOLLOWERS&style=for-the-badge&color=8b5cf6&labelColor=101830&logo=github&logoColor=7dd3fc" alt="followers" />
+  <img src="https://img.shields.io/badge/FOCUS-VUE%20%C3%97%20SPRING-22d3ee?style=for-the-badge&labelColor=101830" alt="focus" />
+  <img src="https://img.shields.io/badge/OPEN%20TO-IDEAS-f472b6?style=for-the-badge&labelColor=101830" alt="open to ideas" />
 </div>
 
 ---
 
-<div align="center">
+## ☀️ 今日天气 · Today's Weather
 
-**今天的天气，正好是适合写代码的天气**
+<div align="center">
+  <sub>每天的天气由 Actions 自动刷新，就像主页也会一直变化下去。</sub>
+</div>
 
 <!--START_SECTION:weather-->
 
@@ -29,49 +39,107 @@
 
 <!--END_SECTION:weather-->
 
+---
+
+## 🚀 最近在折腾 · What I'm building
+
+<table align="center" width="100%">
+<tr>
+
+<td align="center" width="33%">
+  <b>💌 Lover_Days</b>
+  <sub>记录每一个值得纪念的日子</sub>
+  <br />
+  <img src="https://img.shields.io/badge/Vue_3-41B883?style=flat-square&logo=vuedotjs&logoColor=0b1020" alt="Vue 3" />
+  <img src="https://img.shields.io/github/stars/Great-Hyw/Lover_Days?style=flat-square&label=stars&color=22d3ee" alt="stars" />
+  <br />
+  <sub>一开始只是想记日子，后来一路写成了应用。</sub>
+  <br />
+  <b><a href="https://github.com/Great-Hyw/Lover_Days">去点开看看 →</a></b>
+</td>
+
+<td align="center" width="33%">
+  <b>🎯 Project Coach</b>
+  <sub>装在 IDEA 里的练习教练</sub>
+  <br />
+  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-Plugin-f472b6?style=flat-square&logo=intellijidea&logoColor=0b1020" alt="IDEA Plugin" />
+  <img src="https://img.shields.io/badge/Java-23-f89820?style=flat-square&logo=openjdk&logoColor=0b1020" alt="Java" />
+  <br />
+  <sub>负责出题、验收，我负责写。</sub>
+  <br />
+  <b><a href="https://github.com/Great-Hyw/project-coach">看看它长什么样 →</a></b>
+</td>
+
+<td align="center" width="33%">
+  <b>📚 Learn_spring</b>
+  <sub>一本翻旧了的练习簿</sub>
+  <br />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=0b1020" alt="Spring Boot" />
+  <img src="https://img.shields.io/github/stars/Great-Hyw/Learn_spring?style=flat-square&label=stars&color=22d3ee" alt="stars" />
+  <br />
+  <sub>看懂不算懂，写出来才算。</sub>
+  <br />
+  <b><a href="https://github.com/Great-Hyw/Learn_spring">翻翻代码 →</a></b>
+</td>
+
+</tr>
+</table>
+
+<p align="right">还有更多正在生长的想法，都在 <a href="https://github.com/Great-Hyw?tab=repositories">全部仓库</a> 里 ↗</p>
+
+---
+
+## 🧰 手边常摸的几样 · My Toolbox
+
+<div align="center">
+
+**写界面 · Frontend**
+
+<img src="https://img.shields.io/badge/Vue_3-1b2440?style=flat-square&logo=vuedotjs&logoColor=41B883" alt="Vue 3" />
+<img src="https://img.shields.io/badge/Vite-1b2440?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
+<img src="https://img.shields.io/badge/Pinia-1b2440?style=flat-square&logo=pinia&logoColor=FFD859" alt="Pinia" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-1b2440?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/JavaScript-1b2440?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+
+**写接口 · Backend**
+
+<img src="https://img.shields.io/badge/Java-1b2440?style=flat-square&logo=openjdk&logoColor=f89820" alt="Java" />
+<img src="https://img.shields.io/badge/Spring_Boot-1b2440?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/MyBatis-1b2440?style=flat-square" alt="MyBatis" />
+<img src="https://img.shields.io/badge/MySQL-1b2440?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
+<img src="https://img.shields.io/badge/JWT-1b2440?style=flat-square&logo=jsonwebtokens&logoColor=FB015B" alt="JWT" />
+
+**把东西送上线 · Deploy**
+
+<img src="https://img.shields.io/badge/Cloudflare-1b2440?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/GitHub_Actions-1b2440?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Git-1b2440?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+<img src="https://img.shields.io/badge/Maven-1b2440?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" />
+
 </div>
-
----
-
-## 最近在折腾
-
-**Lover_Days** —— 一开始只是想记日子。
-后来觉得它应该好看一点、顺手一点，于是一路写成了一个 Vue 应用。每次加功能前都会问自己一句：真的会用吗。
-
-**[去点开看看 →](https://github.com/Great-Hyw/Lover_Days)**
-
-**Project Coach** —— 装在 IDEA 里的练习教练。
-学东西最难的不是看不懂，是不知道练什么。所以它负责出题、验收，我负责写。
-
-**[看看它长什么样 →](https://github.com/Great-Hyw/project-coach)**
-
-**Learn_spring** —— 一本翻旧了的练习簿。
-看懂不算懂，写出来才算。这里是一行行敲过的后端练习。
-
-**[翻翻代码 →](https://github.com/Great-Hyw/Learn_spring)**
-
----
-
-## 手边常摸的几样
-
-**写界面** Vue 3 · Vite · Pinia · Tailwind CSS · JavaScript
-**写接口** Java · Spring Boot · MyBatis · MySQL
-**把东西送上线** Git · Maven · GitHub Actions · Cloudflare
 
 > 工具够用就好，剩下的时间留给把东西做出来。
 
 ---
 
-## 一些固执的小习惯
+## 🦊 一些固执的小习惯 · Small Rituals
 
-- 先做出来，再做好看。像素级的纠结要留到最后。
-- 报错信息一定从头读完，急着改往往改错地方。
-- debug 走过一遍的路，就想办法记下来，因为大概率还会再走一次。
-- 想做的点子排着队，一次只放一个出来。
+- 🛠️ 先做出来，再做好看。像素级的纠结要留到最后。
+- 🔍 报错信息一定从头读完，急着改往往改错地方。
+- 📓 debug 走过一遍的路，就想办法记下来，因为大概率还会再走一次。
+- 🎰 想做的点子排着队，一次只放一个出来。
 
 ---
 
-## 代码留下的痕迹
+## 📈 最近写代码的状态 · Writing Habits
+
+<div align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Great-Hyw&theme=tokyonight&hide_border=true&border_radius=12&short_numbers=true" alt="GitHub Streak" />
+</div>
+
+---
+
+## 🐍 贡献吞噬者 · Contribution Snake
 
 <sub>一格一天，颜色越深 = 那天写得越多。它每天自己长一点。</sub>
 
@@ -80,10 +148,16 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Great-Hyw/Great-Hyw@output/github-contribution-grid-snake-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Great-Hyw/Great-Hyw@output/github-contribution-grid-snake.svg" />
-      <img src="https://cdn.jsdelivr.net/gh/Great-Hyw/Great-Hyw@output/github-contribution-grid-snake.svg" alt="contribution snake" />
+      <img src="https://cdn.jsdelivr.net/gh/Great-Hyw/Great-Hyw@output/github-contribution-grid-snake.svg" alt="contribution snake — 每一格代表一天，颜色深浅代表当天提交次数" />
     </picture>
   </a>
+  <br />
+  <sub>👆 点开这张图 = 打开「可悬停版」：鼠标停在任意格子上，显示那天的日期和提交次数</sub>
 </div>
+
+---
+
+## 📅 提交日历 · Commit Calendar
 
 <!--START_SECTION:contribs-->
 
@@ -104,10 +178,16 @@
 
 ---
 
+## 🤝 交个朋友 · Say Hi
+
 <div align="center">
 
-<sub>这里没有太多宏大的目标，只有一件件想做、正在做、做完了的东西。</sub>
+这里没有太多宏大的目标，只有一件件想做、正在做、做完了的东西。
 
-<sub>如果你也在学 Vue 或 Spring，欢迎来 [Issues](https://github.com/Great-Hyw/Great-Hyw/issues) 聊两句 · 顺手点个 ⭐ 也很好</sub>
+如果你也在学 **Vue** 或 **Spring**，欢迎来 [Issues](https://github.com/Great-Hyw/Great-Hyw/issues) 聊两句 · 顺手点个 ⭐ 也很好
+
+<br />
+
+<img src="./assets/banner-footer.svg" alt="Thanks for visiting — 感谢来访" width="850" />
 
 </div>
