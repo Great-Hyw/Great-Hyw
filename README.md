@@ -1,197 +1,60 @@
 <!--
-  Great-Hyw · GitHub Profile README
-  Style: night-tech — deep navy panels · neon cyan × violet glow
-  · 全站配色与 assets/ 本地 SVG 统一：面板 #0d1424 / 霓虹 #22d3ee · #8b5cf6 · #f472b6
-
-  维护提示 · Maintainer notes
-  · 天气区块：.github/workflows/weather.yml + scripts/weather.py（Open-Meteo，免费无 Key），
-    每天北京时间 07:00 / 19:00 自动刷新；换城市改 workflow 里的 --city / --lat / --lon，
-    README 里的 START/END 标记不要删
-  · 提交日历：.github/workflows/contrib-calendar.yml + scripts/contrib_calendar.py，
-    每天自动刷新；想显示 20 周就加 --weeks 20
-  · 「可悬停的蛇」是独立静态页 snake/，需开 GitHub Pages 才能访问：
-    Settings → Pages → Deploy from a branch → main / (root)；
-    页面数据由同一个 Action 写进 snake/data.json
-  · 换精选项目：改下面 pin 卡片（assets/pin-*.svg）或直接换成 shields.io 徽章即可
-  · ⚠️ 2026-12-09：github-readme-stats / capsule-render / activity-graph 这类 vercel.app
-    服务在国内网络无法访问（链接存在但图片载不出来），所以横幅、数据卡片、pin 卡片
-    已换成仓库 assets/ 里的本地 SVG（数字手工维护，改动后直接提交即可）；
-    要改卡片内容就编辑对应 SVG 文本。网络通畅时想用回动态卡片，可参考注释里的原地址。
--->
-
-<!-- ── 顶部横幅（本地 SVG：capsule-render 的 vercel.app 实例国内加载失败） ── -->
+  Great-Hyw · Profile README
+  单文件设计：无需上传 assets，也不依赖第三方图片服务。
+  weather / contribs 区块保留现有 Actions 标记，请勿删除或改名。
 <div align="center">
-  <a href="https://github.com/Great-Hyw">
-    <img src="./assets/banner-header.svg" alt="Great-Hyw — Huang Youwei · Front-end and Full-stack Developer" width="850" />
-  </a>
+<sub>THE PERSONAL WORKSPACE OF</sub>
+Huang Youwei · Great-Hyw
+把生活里的小想法，做成真正能用的东西。
+Building for everyday life. Learning by making.
+Vue 3   /   Java   /   Spring Boot
+<a href="https://github.com/Great-Hyw/Lover_Days">看看我的作品 ↗</a>   ·   <a href="https://github.com/Great-Hyw?tab=repositories">全部仓库</a>   ·   <a href="https://github.com/Great-Hyw/Great-Hyw/issues">打个招呼</a>
 </div>
-
-<!-- ── 动态打字 ─────────────────────────────────────────────── -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&color=9fb3d9&pause=1200&center=true&vCenter=true&width=680&height=42&lines=Hi%2C+I%27m+Huang+Youwei!;I+build+things+that+feel+alive;Spring+Boot+%C2%B7+Vue+3+%C2%B7+One+commit+at+a+time;Keep+learning%2C+keep+shipping" alt="typing" />
-</div>
-
-<!-- ── 状态徽章 ─────────────────────────────────────────────── -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Great-Hyw&label=VISITORS&color=22d3ee&style=for-the-badge" alt="visitors" />
-  <img src="https://img.shields.io/github/followers/Great-Hyw?label=FOLLOWERS&style=for-the-badge&color=8b5cf6&labelColor=101830&logo=github&logoColor=7dd3fc" alt="followers" />
-  <img src="https://img.shields.io/badge/FOCUS-VUE%20%C3%97%20SPRING-22d3ee?style=for-the-badge&labelColor=101830" alt="focus" />
-  <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-f472b6?style=for-the-badge&labelColor=101830" alt="open to collaboration" />
-</div>
-
 ---
-
-## 🧭 关于我 · About
-
-> 用代码记录生活，用作品讲述故事 · I record life with code and tell stories with what I build. 🎈
-
-- ❤️ **此刻在做 · Currently building**：[Lover_Days](https://github.com/Great-Hyw/Lover_Days) —— 记录每一个值得纪念的日子 · a tiny app for every day worth remembering
-- 🌱 **正在啃 · Learning out loud**：[Leranspring](https://github.com/Great-Hyw/Leranspring) —— Spring Boot 学习路线图：演示 → 练习 → 验收 → 复习，边学边部署 · a Spring Boot learning roadmap with runnable demos and tests
-- 🧩 **技术坐标 · Stack**：Vue 3 前端 × Spring Boot 后端 × Cloudflare 部署
-- 💬 **欢迎交流 · Say hi**：Vue / Java / Spring，聊聊构建过程最好玩
-
+01 / 关于我
+你好，我是 Huang Youwei，也可以叫我 Great-Hyw。
+我喜欢让代码和生活产生一点联系：一个记录纪念日的小应用，一次把知识点写成代码的练习，或是一件让学习更顺手的工具。
+目前主要围绕 Vue 3 + Spring Boot 做项目，也在学习从界面、接口到部署的完整过程。比起堆叠技术名词，我更希望这里留下的是：做了什么、为什么做，以及下一步可以怎样变好。
+> 用代码记录生活，用作品讲述故事。
+02 / 从这些作品认识我
+01 — Lover_Days
+让值得纪念的日子，有一个被认真收藏的地方。
+一个围绕恋爱纪念日展开的小项目，也是我把生活中的想法变成应用的一次实践。
+`生活记录`   `纪念日`   `Vue`
+走进 Lover_Days →
 ---
-
-## 🛠 技术栈 · Tech Stack
-
-<div align="center">
-
-**前端 · Frontend**
-
-<img src="https://img.shields.io/badge/Vue_3-1b2440?style=flat-square&logo=vuedotjs&logoColor=41B883" alt="Vue 3" />
-<img src="https://img.shields.io/badge/Vite-1b2440?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
-<img src="https://img.shields.io/badge/Pinia-1b2440?style=flat-square&logo=pinia&logoColor=FFD859" alt="Pinia" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-1b2440?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/JavaScript-1b2440?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-
-**后端 · Backend**
-
-<img src="https://img.shields.io/badge/Java-1b2440?style=flat-square&logo=openjdk&logoColor=f89820" alt="Java" />
-<img src="https://img.shields.io/badge/Spring_Boot-1b2440?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/MyBatis-1b2440?style=flat-square" alt="MyBatis" />
-<img src="https://img.shields.io/badge/MySQL-1b2440?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
-<img src="https://img.shields.io/badge/JWT-1b2440?style=flat-square&logo=jsonwebtokens&logoColor=FB015B" alt="JWT" />
-
-**工程化 · Tooling**
-
-<img src="https://img.shields.io/badge/Cloudflare-1b2440?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
-<img src="https://img.shields.io/badge/GitHub_Actions-1b2440?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Git-1b2440?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-<img src="https://img.shields.io/badge/Maven-1b2440?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" />
-
-</div>
-
+02 — Project Coach
+把学习和练习，放回写代码的地方。
+一个面向 IntelliJ IDEA 的练习插件项目，提供方向、章节、知识点与难度选择，以及练习生成和验收入口。仓库公开说明了它的恢复与继续开发背景。
+`开发者工具`   `IntelliJ IDEA`   `练习与验收`
+了解 Project Coach →
 ---
-
-## 📊 数据面板 · GitHub Stats
-
-<!-- github-readme-stats 的 vercel.app 实例国内载不出来；
-     streak-stats.demolab.com 实测可用，保留动态卡片（tokyonight 主题与全站一致）。
-     想用回动态 Stats / Top-Langs（需代理）可换回：
-https://github-readme-stats.vercel.app/api?username=Great-Hyw&show_icons=true&theme=radical
-https://github-readme-stats.vercel.app/api/top-langs/?username=Great-Hyw&layout=compact&theme=radical -->
-<div align="center">
-  <img height="140" src="./assets/stats-card.svg" alt="GitHub Stats — 本地卡片，数字手工维护" />
-  <img height="140" src="./assets/langs-card.svg" alt="Most Used Languages — 本地卡片，数字手工维护" />
-</div>
-
-<div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Great-Hyw&theme=tokyonight&hide_border=true&border_radius=12&short_numbers=true" alt="GitHub Streak" />
-</div>
-
-<!-- 活动折线图（github-readme-activity-graph，vercel.app）国内无法加载，注释保留：
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Great-Hyw&theme=radical&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution Activity" />
- Activity 的替代视图见下面的提交日历与贡献蛇。 -->
-
----
-
-## 🎡 精选项目 · Featured Projects
-
-<div align="center">
-  <a href="https://github.com/Great-Hyw/Lover_Days">
-    <img width="45%" src="./assets/pin-lover-days.svg" alt="Lover_Days — 记录每一个值得纪念的日子" />
-  </a>
-  <a href="https://github.com/Great-Hyw/Leranspring">
-    <img width="45%" src="./assets/pin-leranspring.svg" alt="Leranspring — Spring Boot 学习路线图" />
-  </a>
-  <!-- pin 卡片（github-readme-stats /api/pin/，vercel.app）国内加载失败，注释保留：
-<img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Great-Hyw&repo=Lover_Days&theme=radical" alt="Lover_Days" />
-<img width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=Great-Hyw&repo=Leranspring&theme=radical" alt="Leranspring" />
-  -->
-</div>
-
-<div align="center">
-  <sub>→ <a href="https://github.com/Great-Hyw?tab=repositories">查看全部仓库 · Explore all repositories</a></sub>
-</div>
-
----
-
-## 🌤 今日天气 · Weather
-
-<!--
-  ⚠️ 下面这一块由 GitHub Actions 自动写入，请勿删除 START/END 标记。
-  工作流：.github/workflows/weather.yml（脚本 scripts/weather.py）
-  数据源：Open-Meteo（免费、无需 API Key）· 每天北京时间 07:00 / 19:00 各刷新一次
-  换城市：改 weather.yml 里的 --city / --lat / --lon 即可
--->
+03 — Learn_spring
+不止读懂一个概念，也试着把它写出来。
+我的 Spring 学习练习仓库。从具体代码出发，逐步积累对 Java 后端开发的理解。
+`Java`   `Spring`   `学习记录`
+查看学习代码 →
+<p align="right"><a href="https://github.com/Great-Hyw?tab=repositories">还有更多正在生长的想法 ↗</a></p>
+03 / 我的工具箱
+方向	使用与学习中的技术
+界面与交互	Vue 3 · Vite · Pinia · Tailwind CSS · JavaScript
+接口与数据	Java · Spring Boot · MyBatis · MySQL
+构建与交付	Git · Maven · GitHub Actions · Cloudflare
+不追求把列表写得更长，先把手里的工具用得更好。
+04 / 工作台之外
+这里也留一点日常：今天的天气、最近的代码足迹，以及那条穿过贡献日历的小蛇。
+<details>
+<summary><b>天气 / 给主页留一点生活气息</b></summary>
 <!--START_SECTION:weather-->
-
 <div align="center">
   <b>☀️ 抚州 · 晴 2.2℃</b><br />
   <sub>体感 -1℃　·　湿度 70%　·　风 1 级（3 km/h）　·　今日 -2~9℃　·　降水概率 0%　·　更新于 2026-12-21 09:45</sub>
 </div>
-
 <!--END_SECTION:weather-->
-
----
-
-## 🐍 贡献吞噬者 · Contribution Snake
-
-<sub>看我咬不咬你就完了 · Watch it chomp through my commit calendar · 每一格 = 一天，颜色越深 = 当天提交越多</sub>
-
-<!--
-  说明：snk 生成的蛇只是一段「贡献日历动画」，格子颜色 = 当天提交量（0 / 1-2 / 3-5 / 6-9 / 10+ 五档）。
-  图片里的 SVG 会被 GitHub 当图片渲染，脚本 / 样式 / <title> 全部失效，鼠标事件也进不去 ——
-  README 里的蛇永远做不出悬停提示，这是浏览器的规则，不是配置问题。
-  所以另放了一个独立静态页 snake/（点开上面这张蛇图就是它）：
-  它把同一份蛇 SVG 内联进页面、再把每天次数叠上去，格子就可以悬停显示「日期 + 当天提交次数」。
-  该页需要 GitHub Pages：仓库 Settings → Pages → Deploy from a branch → main / (root)，
-  然后访问 https://great-hyw.github.io/Great-Hyw/snake/ （也可以在 Cloudflare Pages 托管同一目录）。
-  不想开页面时的替代：上方 Contribution Activity 图（x 轴日期、y 轴次数）或下方提交日历的悬停。
-  这里用 jsDelivr CDN 而不是 raw.githubusercontent.com：raw 在国内经常被墙，且 GitHub 不会替 raw 走 camo 代理。
-  若哪天 CDN 也不稳，可把下面三处 URL 换回：
-  https://raw.githubusercontent.com/Great-Hyw/Great-Hyw/output/github-contribution-grid-snake.svg
-  https://raw.githubusercontent.com/Great-Hyw/Great-Hyw/output/github-contribution-grid-snake-dark.svg
--->
-
-<div align="center">
-  <a href="https://great-hyw.github.io/Great-Hyw/snake/" target="_blank" rel="noopener">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/Great-Hyw/Great-Hyw@output/github-contribution-grid-snake-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/Great-Hyw/Great-Hyw@output/github-contribution-grid-snake.svg" />
-      <img src="https://cdn.jsdelivr.net/gh/Great-Hyw/Great-Hyw@output/github-contribution-grid-snake.svg" alt="contribution snake — 每一格代表一天，颜色深浅代表当天提交次数" />
-    </picture>
-  </a>
-  <br />
-  <sub>👆 点开这张图 = 打开「可悬停版」：鼠标停在任意格子上，显示那天的日期和提交次数</sub>
-</div>
-
----
-
-## 📅 提交日历 · Hover Me
-
-<sub>一格 = 一天，字符越密 = 当天提交越多（· ░ ▒ ▓ █）　·　把鼠标停在格子上，浏览器会显示「日期 + 当天提交次数」</sub>
-
-<!--
-  为什么不用上面的蛇做悬停？因为蛇是 <img> 里的 SVG：浏览器以图片方式加载时，
-  图片内部的脚本、样式、<title> 全部失效，鼠标事件也进不去 —— 图片永远不会有 tooltip。
-  所以这里改用 HTML <table>：单元格的 title 属性由 GitHub 保留（白名单里有 title），
-  悬停时浏览器会弹出原生提示。数据来自 https://github.com/users/Great-Hyw/contributions
-  （公开页面，不需要任何 token），由 .github/workflows/contrib-calendar.yml 每天自动刷新。
--->
-<!-- ⚠️ 下面这一块由 GitHub Actions 自动写入，请勿删除 START/END 标记 -->
+</details>
+<details>
+<summary><b>代码足迹 / 一点一点，把想法变成作品</b></summary>
 <!--START_SECTION:contribs-->
-
 <table align="center">
 <tr><td align="center"></td><td align="center"></td><td align="center"><sub>10月</sub></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"><sub>11月</sub></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"><sub>12月</sub></td><td align="center"></td><td align="center"></td></tr>
 <tr><td align="center"><sub>一</sub></td><td align="center" title="2026-09-28（周一）· 0 次提交">·</td><td align="center" title="2026-10-05（周一）· 0 次提交">·</td><td align="center" title="2026-10-12（周一）· 2 次提交">░</td><td align="center" title="2026-10-19（周一）· 0 次提交">·</td><td align="center" title="2026-10-26（周一）· 0 次提交">·</td><td align="center" title="2026-11-02（周一）· 0 次提交">·</td><td align="center" title="2026-11-09（周一）· 0 次提交">·</td><td align="center" title="2026-11-16（周一）· 1 次提交">░</td><td align="center" title="2026-11-23（周一）· 4 次提交">▒</td><td align="center" title="2026-11-30（周一）· 1 次提交">░</td><td align="center" title="2026-12-07（周一）· 3 次提交">▒</td><td align="center" title="2026-12-14（周一）· 0 次提交">·</td><td align="center" title="2026-12-21（周一）· 0 次提交">·</td></tr>
@@ -202,27 +65,16 @@ https://github-readme-stats.vercel.app/api/top-langs/?username=Great-Hyw&layout=
 <tr><td align="center"><sub>六</sub></td><td align="center" title="2026-10-03（周六）· 0 次提交">·</td><td align="center" title="2026-10-10（周六）· 0 次提交">·</td><td align="center" title="2026-10-17（周六）· 0 次提交">·</td><td align="center" title="2026-10-24（周六）· 0 次提交">·</td><td align="center" title="2026-10-31（周六）· 0 次提交">·</td><td align="center" title="2026-11-07（周六）· 0 次提交">·</td><td align="center" title="2026-11-14（周六）· 0 次提交">·</td><td align="center" title="2026-11-21（周六）· 1 次提交">░</td><td align="center" title="2026-11-28（周六）· 0 次提交">·</td><td align="center" title="2026-12-05（周六）· 0 次提交">·</td><td align="center" title="2026-12-12（周六）· 0 次提交">·</td><td align="center" title="2026-12-19（周六）· 0 次提交">·</td><td align="center"></td></tr>
 <tr><td align="center"><sub>日</sub></td><td align="center" title="2026-10-04（周日）· 0 次提交">·</td><td align="center" title="2026-10-11（周日）· 0 次提交">·</td><td align="center" title="2026-10-18（周日）· 0 次提交">·</td><td align="center" title="2026-10-25（周日）· 0 次提交">·</td><td align="center" title="2026-11-01（周日）· 0 次提交">·</td><td align="center" title="2026-11-08（周日）· 0 次提交">·</td><td align="center" title="2026-11-15（周日）· 0 次提交">·</td><td align="center" title="2026-11-22（周日）· 6 次提交">▓</td><td align="center" title="2026-11-29（周日）· 0 次提交">·</td><td align="center" title="2026-12-06（周日）· 1 次提交">░</td><td align="center" title="2026-12-13（周日）· 0 次提交">·</td><td align="center" title="2026-12-20（周日）· 8 次提交">█</td><td align="center"></td></tr>
 </table>
-
 <sub>近 13 周（2026-09-28 → 2026-12-21）共 44 次提交　·　字符越密 = 当天提交越多：· ░ ▒ ▓ █　·　把鼠标停在格子上即可看当天日期与次数</sub>
-
 <!--END_SECTION:contribs-->
-
+打开贡献蛇互动页 →
+</details>
 ---
-
-## 🤝 交个朋友 · Connect
-
 <div align="center">
-  <a href="https://github.com/Great-Hyw">
-    <img src="https://img.shields.io/badge/GitHub-@Great--Hyw-22d3ee?style=for-the-badge&logo=github&logoColor=0b1020" alt="GitHub" />
-  </a>
-  <br />
-  <sub>欢迎在 Issues 里找我聊天 · 也欢迎给我的项目点一颗 ⭐ 一起把它们养大</sub>
-</div>
+好的作品，往往从一句「不如试试」开始。
+如果你也在学习 Vue / Java / Spring，
 
-<div align="center">
-  <sub>“把每一个值得纪念的日子，都写成代码。” · “Turn every day worth remembering into code.”</sub>
-</div>
-
-<div align="center">
-  <img src="./assets/banner-footer.svg" alt="Thanks for visiting · 感谢来访" width="850" />
+或者对某个项目有想法，欢迎来聊聊。
+交流想法 ↗   ·   浏览项目 ↗
+<sub>Thanks for stopping by. 下一次见面，希望这里又多了一件新作品。</sub>
 </div>
