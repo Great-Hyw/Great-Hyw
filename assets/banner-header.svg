@@ -1,15 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="230" viewBox="0 0 850 230" role="img" aria-label="Great-Hyw — Huang Youwei · Front-end and Full-stack Developer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="1" stop-color="#1e3e66"/>
+      <stop offset="0" stop-color="#0b1020"><animate attributeName="stop-color" values="#0b1020;#101a33;#0b1020" dur="9s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#1e3e66"><animate attributeName="stop-color" values="#1e3e66;#2a4f80;#1e3e66" dur="9s" repeatCount="indefinite"/></stop>
     </linearGradient>
+    <radialGradient id="glow1" cx="0.8" cy="0.15" r="0.7">
+      <stop offset="0" stop-color="#3b6cb2"/>
+      <stop offset="1" stop-color="#0b1020" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.15" cy="0.85" r="0.6">
+      <stop offset="0" stop-color="#2e4a86"/>
+      <stop offset="1" stop-color="#0b1020" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="tt" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#b8cff2"/>
+      <stop offset="0" stop-color="#ffffff"><animate attributeName="stop-color" values="#ffffff;#bcd4f5;#ffffff" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#b8cff2"><animate attributeName="stop-color" values="#b8cff2;#7fa7dd;#b8cff2" dur="6s" repeatCount="indefinite"/></stop>
     </linearGradient>
   </defs>
   <rect width="850" height="230" fill="url(#bg)"/>
-  <text x="425" y="118" text-anchor="middle" font-family="'Segoe UI',Verdana,sans-serif" font-size="74" font-weight="800" fill="url(#tt)" letter-spacing="1">Great-Hyw</text>
-  <text x="425" y="152" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="16" fill="#9cb8e0" letter-spacing="3">HUANG YOUWEI · FRONT-END × FULL-STACK</text>
+  <rect width="850" height="230" fill="url(#glow1)"><animate attributeName="opacity" values="0.25;0.5;0.25" dur="7s" repeatCount="indefinite"/></rect>
+  <rect width="850" height="230" fill="url(#glow2)"><animate attributeName="opacity" values="0.15;0.4;0.15" dur="11s" repeatCount="indefinite" begin="1.5s"/></rect>
+  <text x="425" y="118" text-anchor="middle" font-family="'Segoe UI',Verdana,sans-serif" font-size="74" font-weight="800" fill="url(#tt)" letter-spacing="1">
+    Great-Hyw
+    <animate attributeName="opacity" values="0;1" dur="1.2s" repeatCount="1" fill="freeze"/>
+  </text>
+  <text x="425" y="152" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="16" fill="#9cb8e0" letter-spacing="3">
+    HUANG YOUWEI · FRONT-END × FULL-STACK
+    <animate attributeName="opacity" values="0;1" dur="1.2s" begin="0.4s" repeatCount="1" fill="freeze"/>
+  </text>
 </svg>

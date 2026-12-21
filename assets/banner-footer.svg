@@ -1,15 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="140" viewBox="0 0 850 140" role="img" aria-label="Thanks for visiting · 感谢来访">
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="140" viewBox="0 0 850 140" role="img" aria-label="Thanks for visiting">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="1" stop-color="#1e3e66"/>
+      <stop offset="0" stop-color="#0b1020"><animate attributeName="stop-color" values="#0b1020;#101a33;#0b1020" dur="9s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#1e3e66"><animate attributeName="stop-color" values="#1e3e66;#2a4f80;#1e3e66" dur="9s" repeatCount="indefinite"/></stop>
     </linearGradient>
+    <radialGradient id="glow1" cx="0.85" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#3b6cb2"/>
+      <stop offset="1" stop-color="#0b1020" stop-opacity="0"/>
+    </radialGradient>
     <linearGradient id="tt" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#b8cff2"/>
+      <stop offset="0" stop-color="#ffffff"><animate attributeName="stop-color" values="#ffffff;#bcd4f5;#ffffff" dur="6s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#b8cff2"><animate attributeName="stop-color" values="#b8cff2;#7fa7dd;#b8cff2" dur="6s" repeatCount="indefinite"/></stop>
     </linearGradient>
   </defs>
   <rect width="850" height="140" fill="url(#bg)"/>
-  <text x="425" y="76" text-anchor="middle" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',Verdana,sans-serif" font-size="21" font-weight="600" fill="url(#tt)">Thanks for visiting · 感谢来访</text>
-  <text x="425" y="106" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="13" fill="#9cb8e0">git commit -m "see you next time"</text>
+  <rect width="850" height="140" fill="url(#glow1)"><animate attributeName="opacity" values="0.2;0.45;0.2" dur="8s" repeatCount="indefinite"/></rect>
+  <text x="425" y="78" text-anchor="middle" font-family="'Segoe UI',Verdana,sans-serif" font-size="26" font-weight="700" fill="url(#tt)" letter-spacing="1">
+    Thanks for visiting · 感谢来访
+    <animate attributeName="opacity" values="0;1" dur="1.2s" repeatCount="1" fill="freeze"/>
+  </text>
+  <text x="425" y="104" text-anchor="middle" font-family="'Consolas','Courier New',monospace" font-size="13" fill="#9cb8e0" letter-spacing="2">
+    git commit -m &quot;see you next time&quot;
+    <animate attributeName="opacity" values="0;1" dur="1.2s" begin="0.4s" repeatCount="1" fill="freeze"/>
+  </text>
 </svg>
