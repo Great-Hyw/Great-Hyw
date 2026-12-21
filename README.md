@@ -12,14 +12,14 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&color=9fb3d9&pause=1200&center=true&vCenter=true&width=680&height=40&lines=Hi%2C+I%27m+Huang+Youwei!;Building+little+things+that+feel+alive;Vue+3+%C2%B7+Spring+Boot+%C2%B7+one+commit+at+a+time;Keep+learning%2C+keep+shipping" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&color=22d3ee&pause=1200&center=true&vCenter=true&width=680&height=40&lines=Hi%2C+I%27m+Huang+Youwei!;Building+little+things+that+feel+alive;Vue+3+%C2%B7+Spring+Boot+%C2%B7+one+commit+at+a+time;Keep+learning%2C+keep+shipping" alt="typing" />
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Great-Hyw&label=VISITORS&color=22d3ee&style=for-the-badge" alt="visitors" />
-  <img src="https://img.shields.io/github/followers/Great-Hyw?label=FOLLOWERS&style=for-the-badge&color=8b5cf6&labelColor=101830&logo=github&logoColor=7dd3fc" alt="followers" />
-  <img src="https://img.shields.io/badge/FOCUS-VUE%20%C3%97%20SPRING-22d3ee?style=for-the-badge&labelColor=101830" alt="focus" />
-  <img src="https://img.shields.io/badge/OPEN%20TO-IDEAS-f472b6?style=for-the-badge&labelColor=101830" alt="open to ideas" />
+  <img src="https://komarev.com/ghpvc/?username=Great-Hyw&label=VISITORS&color=1b2440&labelColor=0d1424&style=for-the-badge" alt="visitors" />
+  <img src="https://img.shields.io/github/followers/Great-Hyw?label=FOLLOWERS&style=for-the-badge&color=1b2440&labelColor=0d1424&logo=github&logoColor=22d3ee" alt="followers" />
+  <img src="https://img.shields.io/badge/FOCUS-VUE%20%C3%97%20SPRING-1b2440?style=for-the-badge&labelColor=0d1424" alt="focus" />
+  <img src="https://img.shields.io/badge/OPEN%20TO-IDEAS-1b2440?style=for-the-badge&labelColor=0d1424" alt="open to ideas" />
 </div>
 
 ---
@@ -50,8 +50,8 @@
   <b>💌 Lover_Days</b>
   <sub>记录每一个值得纪念的日子</sub>
   <br />
-  <img src="https://img.shields.io/badge/Vue_3-41B883?style=flat-square&logo=vuedotjs&logoColor=0b1020" alt="Vue 3" />
-  <img src="https://img.shields.io/github/stars/Great-Hyw/Lover_Days?style=flat-square&label=stars&color=22d3ee" alt="stars" />
+  <img src="https://img.shields.io/badge/Vue_3-f472b6?style=flat-square&labelColor=0d1424&logo=vuedotjs&logoColor=white" alt="Vue 3" />
+  <img src="https://img.shields.io/github/stars/Great-Hyw/Lover_Days?style=flat-square&label=stars&color=0d1424" alt="stars" />
   <br />
   <sub>一开始只是想记日子，后来一路写成了应用。</sub>
   <br />
@@ -62,8 +62,8 @@
   <b>🎯 Project Coach</b>
   <sub>装在 IDEA 里的练习教练</sub>
   <br />
-  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-Plugin-f472b6?style=flat-square&logo=intellijidea&logoColor=0b1020" alt="IDEA Plugin" />
-  <img src="https://img.shields.io/badge/Java-23-f89820?style=flat-square&logo=openjdk&logoColor=0b1020" alt="Java" />
+  <img src="https://img.shields.io/badge/IntelliJ%20IDEA-Plugin-8b5cf6?style=flat-square&labelColor=0d1424&logo=intellijidea&logoColor=white" alt="IDEA Plugin" />
+  <img src="https://img.shields.io/badge/Java-23-8b5cf6?style=flat-square&labelColor=0d1424&logo=openjdk&logoColor=white" alt="Java" />
   <br />
   <sub>负责出题、验收，我负责写。</sub>
   <br />
@@ -74,8 +74,8 @@
   <b>📚 Learn_spring</b>
   <sub>一本翻旧了的练习簿</sub>
   <br />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=0b1020" alt="Spring Boot" />
-  <img src="https://img.shields.io/github/stars/Great-Hyw/Learn_spring?style=flat-square&label=stars&color=22d3ee" alt="stars" />
+  <img src="https://img.shields.io/badge/Spring_Boot-22d3ee?style=flat-square&labelColor=0d1424&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/github/stars/Great-Hyw/Learn_spring?style=flat-square&label=stars&color=0d1424" alt="stars" />
   <br />
   <sub>看懂不算懂，写出来才算。</sub>
   <br />
@@ -95,26 +95,26 @@
 
 **写界面 · Frontend**
 
-<img src="https://img.shields.io/badge/Vue_3-1b2440?style=flat-square&logo=vuedotjs&logoColor=41B883" alt="Vue 3" />
-<img src="https://img.shields.io/badge/Vite-1b2440?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
-<img src="https://img.shields.io/badge/Pinia-1b2440?style=flat-square&logo=pinia&logoColor=FFD859" alt="Pinia" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-1b2440?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/JavaScript-1b2440?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Vue_3-1b2440?style=flat-square&labelColor=0d1424&logo=vuedotjs&logoColor=white" alt="Vue 3" />
+<img src="https://img.shields.io/badge/Vite-1b2440?style=flat-square&labelColor=0d1424&logo=vite&logoColor=white" alt="Vite" />
+<img src="https://img.shields.io/badge/Pinia-1b2440?style=flat-square&labelColor=0d1424&logo=pinia&logoColor=white" alt="Pinia" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-1b2440?style=flat-square&labelColor=0d1424&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+<img src="https://img.shields.io/badge/JavaScript-1b2440?style=flat-square&labelColor=0d1424&logo=javascript&logoColor=white" alt="JavaScript" />
 
 **写接口 · Backend**
 
-<img src="https://img.shields.io/badge/Java-1b2440?style=flat-square&logo=openjdk&logoColor=f89820" alt="Java" />
-<img src="https://img.shields.io/badge/Spring_Boot-1b2440?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
-<img src="https://img.shields.io/badge/MyBatis-1b2440?style=flat-square" alt="MyBatis" />
-<img src="https://img.shields.io/badge/MySQL-1b2440?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
-<img src="https://img.shields.io/badge/JWT-1b2440?style=flat-square&logo=jsonwebtokens&logoColor=FB015B" alt="JWT" />
+<img src="https://img.shields.io/badge/Java-1b2440?style=flat-square&labelColor=0d1424&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/Spring_Boot-1b2440?style=flat-square&labelColor=0d1424&logo=springboot&logoColor=white" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/MyBatis-1b2440?style=flat-square&labelColor=0d1424" alt="MyBatis" />
+<img src="https://img.shields.io/badge/MySQL-1b2440?style=flat-square&labelColor=0d1424&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/JWT-1b2440?style=flat-square&labelColor=0d1424&logo=jsonwebtokens&logoColor=white" alt="JWT" />
 
 **把东西送上线 · Deploy**
 
-<img src="https://img.shields.io/badge/Cloudflare-1b2440?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare" />
-<img src="https://img.shields.io/badge/GitHub_Actions-1b2440?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Git-1b2440?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-<img src="https://img.shields.io/badge/Maven-1b2440?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" />
+<img src="https://img.shields.io/badge/Cloudflare-1b2440?style=flat-square&labelColor=0d1424&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/GitHub_Actions-1b2440?style=flat-square&labelColor=0d1424&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Git-1b2440?style=flat-square&labelColor=0d1424&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/Maven-1b2440?style=flat-square&labelColor=0d1424&logo=apachemaven&logoColor=white" alt="Maven" />
 
 </div>
 
@@ -134,7 +134,7 @@
 ## 📈 最近写代码的状态 · Writing Habits
 
 <div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Great-Hyw&theme=tokyonight&hide_border=true&border_radius=12&short_numbers=true" alt="GitHub Streak" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=Great-Hyw&theme=github-dark&hide_border=true&border_radius=12&short_numbers=true" alt="GitHub Streak" />
 </div>
 
 ---
